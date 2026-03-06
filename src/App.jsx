@@ -1,9 +1,9 @@
 // App.jsx — Root component. All other components render inside this.
 
-import Pricing from './pages/Pricing';
+import Roomeo from './pages/Roomeo';
 
 function App() {
-    return <Pricing />;
+    return <Roomeo />;
 }
 
 export default App;
