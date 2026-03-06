@@ -15,4 +15,8 @@ export default defineConfig({
   ],
   root: 'src',
   server: { port: 5173 },
+  build: {
+    outDir: '../dist',   // Project root /dist for DreamHost upload
+    emptyOutDir: true,
+  },
 });
